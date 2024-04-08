@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @MrBlargMaster
 - 👀 I’m interested in music
-- 🌱 I’m currently learning GameMaker Language (GML) and also Godot
+- 🌱 I’m currently learning GameMaker Language (GML) and also Unity
 - 📫 How to reach me: MrBlargMaster on Discord or through ultimateblarg@outlook.com for email
 
 <!---
